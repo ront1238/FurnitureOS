@@ -1,0 +1,16 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/FurnitureOS/Scenes/Main.unity
+    guid: 49534e8ef0c8dda468e3614141dc7115
+  m_configObjects:
+    UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: 7052ffde6d4def94c8ae4d01667d1102, type: 2}
+    UnityEditor.XR.ARKit.ARKitSettings: {fileID: 11400000, guid: b9d0da9dfe4d18946a1b5e3f142c54d7, type: 2}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: 6120be57fa770c34ea0a20210149c22a, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 4665dce4d7cc3534d86a036b33bca803, type: 2}
+  m_UseUCBPForAssetBundles: 0

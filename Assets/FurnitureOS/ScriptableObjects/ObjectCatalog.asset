@@ -1,0 +1,171 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5dfe7daa4847f7d4982660ceb5b268ea, type: 3}
+  m_Name: ObjectCatalog
+  m_EditorClassIdentifier: FurnitureOS.Runtime::FurnitureOS.Objects.ObjectCatalog
+  Entries:
+  - Type: 0
+    DisplayName: "\u0412\u043E\u0434\u043E\u043F\u0440\u043E\u0432\u043E\u0434\u043D\u0430\u044F
+      \u0442\u0440\u0443\u0431\u0430"
+    DefaultWidthMm: 20
+    DefaultHeightMm: 600
+    DefaultDepthMm: 20
+    DefaultDiameterMm: 20
+    DefaultBottomMm: 0
+    DefaultWallAttached: 1
+    IsPipe: 1
+    IsOpening: 0
+    ColorHex: '#2F80ED'
+  - Type: 1
+    DisplayName: "\u041A\u0430\u043D\u0430\u043B\u0438\u0437\u0430\u0446\u0438\u043E\u043D\u043D\u0430\u044F
+      \u0442\u0440\u0443\u0431\u0430"
+    DefaultWidthMm: 110
+    DefaultHeightMm: 500
+    DefaultDepthMm: 110
+    DefaultDiameterMm: 110
+    DefaultBottomMm: 0
+    DefaultWallAttached: 1
+    IsPipe: 1
+    IsOpening: 0
+    ColorHex: '#8D6E63'
+  - Type: 2
+    DisplayName: "\u0413\u0430\u0437\u043E\u0432\u0430\u044F \u0442\u0440\u0443\u0431\u0430"
+    DefaultWidthMm: 25
+    DefaultHeightMm: 600
+    DefaultDepthMm: 25
+    DefaultDiameterMm: 25
+    DefaultBottomMm: 0
+    DefaultWallAttached: 1
+    IsPipe: 1
+    IsOpening: 0
+    ColorHex: '#E8B923'
+  - Type: 3
+    DisplayName: "\u0413\u0430\u0437\u043E\u0432\u044B\u0439 \u043A\u043E\u0442\u0451\u043B"
+    DefaultWidthMm: 400
+    DefaultHeightMm: 650
+    DefaultDepthMm: 300
+    DefaultDiameterMm: 0
+    DefaultBottomMm: 800
+    DefaultWallAttached: 1
+    IsPipe: 0
+    IsOpening: 0
+    ColorHex: '#E07A2F'
+  - Type: 4
+    DisplayName: "\u0420\u043E\u0437\u0435\u0442\u043A\u0430"
+    DefaultWidthMm: 80
+    DefaultHeightMm: 80
+    DefaultDepthMm: 12
+    DefaultDiameterMm: 0
+    DefaultBottomMm: 260
+    DefaultWallAttached: 1
+    IsPipe: 0
+    IsOpening: 0
+    ColorHex: '#7F8C9A'
+  - Type: 5
+    DisplayName: "\u0412\u044B\u043A\u043B\u044E\u0447\u0430\u0442\u0435\u043B\u044C"
+    DefaultWidthMm: 80
+    DefaultHeightMm: 80
+    DefaultDepthMm: 12
+    DefaultDiameterMm: 0
+    DefaultBottomMm: 860
+    DefaultWallAttached: 1
+    IsPipe: 0
+    IsOpening: 0
+    ColorHex: '#95A5B3'
+  - Type: 6
+    DisplayName: "\u0412\u0435\u043D\u0442\u0438\u043B\u044F\u0446\u0438\u044F"
+    DefaultWidthMm: 200
+    DefaultHeightMm: 200
+    DefaultDepthMm: 160
+    DefaultDiameterMm: 0
+    DefaultBottomMm: 2100
+    DefaultWallAttached: 1
+    IsPipe: 0
+    IsOpening: 0
+    ColorHex: '#2A9D8F'
+  - Type: 7
+    DisplayName: "\u0420\u0430\u0434\u0438\u0430\u0442\u043E\u0440"
+    DefaultWidthMm: 800
+    DefaultHeightMm: 500
+    DefaultDepthMm: 100
+    DefaultDiameterMm: 0
+    DefaultBottomMm: 150
+    DefaultWallAttached: 1
+    IsPipe: 0
+    IsOpening: 0
+    ColorHex: '#B8C2CC'
+  - Type: 8
+    DisplayName: "\u041E\u043A\u043D\u043E"
+    DefaultWidthMm: 1200
+    DefaultHeightMm: 1400
+    DefaultDepthMm: 80
+    DefaultDiameterMm: 0
+    DefaultBottomMm: 900
+    DefaultWallAttached: 1
+    IsPipe: 0
+    IsOpening: 1
+    ColorHex: '#3D8BD9'
+  - Type: 9
+    DisplayName: "\u0414\u0432\u0435\u0440\u044C"
+    DefaultWidthMm: 900
+    DefaultHeightMm: 2000
+    DefaultDepthMm: 80
+    DefaultDiameterMm: 0
+    DefaultBottomMm: 0
+    DefaultWallAttached: 1
+    IsPipe: 0
+    IsOpening: 1
+    ColorHex: '#A1663A'
+  - Type: 10
+    DisplayName: "\u041F\u043E\u0434\u043E\u043A\u043E\u043D\u043D\u0438\u043A"
+    DefaultWidthMm: 1200
+    DefaultHeightMm: 30
+    DefaultDepthMm: 300
+    DefaultDiameterMm: 0
+    DefaultBottomMm: 900
+    DefaultWallAttached: 1
+    IsPipe: 0
+    IsOpening: 0
+    ColorHex: '#C8A06A'
+  - Type: 11
+    DisplayName: "\u0412\u044B\u0441\u0442\u0443\u043F"
+    DefaultWidthMm: 600
+    DefaultHeightMm: 1000
+    DefaultDepthMm: 200
+    DefaultDiameterMm: 0
+    DefaultBottomMm: 0
+    DefaultWallAttached: 1
+    IsPipe: 0
+    IsOpening: 0
+    ColorHex: '#7D8A99'
+  - Type: 12
+    DisplayName: "\u041A\u043E\u043B\u043E\u043D\u043D\u0430"
+    DefaultWidthMm: 300
+    DefaultHeightMm: 2700
+    DefaultDepthMm: 300
+    DefaultDiameterMm: 0
+    DefaultBottomMm: 0
+    DefaultWallAttached: 0
+    IsPipe: 0
+    IsOpening: 0
+    ColorHex: '#6F7B88'
+  - Type: 13
+    DisplayName: "\u041F\u0440\u043E\u0447\u0435\u0435"
+    DefaultWidthMm: 300
+    DefaultHeightMm: 300
+    DefaultDepthMm: 150
+    DefaultDiameterMm: 0
+    DefaultBottomMm: 0
+    DefaultWallAttached: 0
+    IsPipe: 0
+    IsOpening: 0
+    ColorHex: '#9B7EDE'
